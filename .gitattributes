@@ -1,0 +1,17 @@
+# Binary files - no conversion
+*.dll binary
+*.pdb binary
+*.xnb binary
+*.png binary
+*.jpg binary
+
+# Text files - normalize to LF
+*.json text eol=lf
+*.tmx text eol=lf
+*.txt text eol=lf
+*.cs text eol=lf
+*.md text eol=lf
+
+# OS-specific files to ignore
+.DS_Store binary
+Thumbs.db binary
